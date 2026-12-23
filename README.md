@@ -51,6 +51,8 @@ WITH PORT SECURITY (Sticky + Shutdown):
 
 ## 🗺️ Topology
 
+![Network topology](images/topology.png)
+
 ```
                     ┌──────────────────────────────┐
                     │    2911 Router0               │
@@ -374,3 +376,23 @@ STEP 6 — Recover the port:
 ---
 
 *Part of CCNA 200-301 exam preparation — covering domain: Infrastructure Security (Switch Security, Layer 2 Hardening).*
+
+---
+
+## 📸 Screenshots
+
+**Switch port security**
+
+![Switch port security](images/01-switch-port-security.png)
+
+**Switch port security port security address**
+
+![Switch port security port security address](images/02-switch-port-security-port-security-address.png)
+
+**Switch port security port security address**
+
+![Switch port security port security address](images/03-switch-port-security-port-security-address.png)
+
+**Ping**
+
+![Ping](images/04-ping.png)
